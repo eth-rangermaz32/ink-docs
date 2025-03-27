@@ -51,11 +51,13 @@ Download the binary for a local development node [here](https://github.com/use-i
 # flags for blockchains. It also allows for deploying + interacting
 # with contracts.
 $ rustup component add rust-src
-$ cargo install --locked cargo-contract
+$ cargo install --locked --force --git https://github.com/use-ink/cargo-contract
 
 # Create a simple contract.
 $ cargo contract new flipper && cd flipper
 $ cargo contract build --release
+
+# todo ink-node
 
 # Instantiate this contract on-chain.
 $ cargo contract instantiate --suri //Alice
